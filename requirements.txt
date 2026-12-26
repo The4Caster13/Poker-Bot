@@ -1,0 +1,5 @@
+pokerkit>=0.7
+rlcard>=1.2
+numpy
+setuptools<81
+openpyxl

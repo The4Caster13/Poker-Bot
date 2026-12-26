@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Your own hand history
+saved/advisor_hands.jsonl

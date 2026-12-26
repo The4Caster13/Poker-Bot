@@ -1,0 +1,1139 @@
+{
+  "hands": 5000,
+  "decisions": 6152,
+  "main": "Hybrid",
+  "settings": {
+    "samples": 160,
+    "probe": 0.5,
+    "decay": 0.997,
+    "fold_prior": [
+      0.35,
+      0.45,
+      0.52,
+      0.6
+    ],
+    "risk": 0.22,
+    "sizes": [
+      0.35,
+      0.7,
+      1.1,
+      2.0
+    ],
+    "realise": [
+      0.8,
+      0.88,
+      0.94,
+      1.0
+    ],
+    "realise_bet": [
+      0.8,
+      0.88,
+      0.94,
+      1.0
+    ],
+    "edge": 0.0
+  },
+  "opponents": [
+    "Dissector",
+    "RuleBot",
+    "EquityBot",
+    "BalancedBot",
+    "CallingStation",
+    "Maniac",
+    "Switcher",
+    "RLCard Rule",
+    "RLCard Random"
+  ],
+  "average_hand_strength": 0.503,
+  "players": {
+    "Hybrid": {
+      "profit": 13334.6,
+      "luck": 95.9,
+      "fair_bb100": 264.8,
+      "margin95": 62.2,
+      "hands_won": 0.046,
+      "showdowns": 358,
+      "showdowns_won": 0.492
+    },
+    "Dissector": {
+      "profit": 2972.2,
+      "luck": -7551.6,
+      "fair_bb100": 210.5,
+      "margin95": 61.0,
+      "hands_won": 0.046,
+      "showdowns": 445,
+      "showdowns_won": 0.384
+    },
+    "RuleBot": {
+      "profit": 9135.8,
+      "luck": -2098.7,
+      "fair_bb100": 224.7,
+      "margin95": 57.5,
+      "hands_won": 0.031,
+      "showdowns": 255,
+      "showdowns_won": 0.478
+    },
+    "EquityBot": {
+      "profit": 4375.7,
+      "luck": 1065.8,
+      "fair_bb100": 66.2,
+      "margin95": 38.7,
+      "hands_won": 0.016,
+      "showdowns": 118,
+      "showdowns_won": 0.483
+    },
+    "BalancedBot": {
+      "profit": 12530.0,
+      "luck": -431.1,
+      "fair_bb100": 259.2,
+      "margin95": 68.7,
+      "hands_won": 0.046,
+      "showdowns": 402,
+      "showdowns_won": 0.493
+    },
+    "CallingStation": {
+      "profit": 233.4,
+      "luck": 7169.6,
+      "fair_bb100": -138.7,
+      "margin95": 127.6,
+      "hands_won": 0.219,
+      "showdowns": 2625,
+      "showdowns_won": 0.393
+    },
+    "Maniac": {
+      "profit": -4597.0,
+      "luck": 4608.2,
+      "fair_bb100": -184.1,
+      "margin95": 122.7,
+      "hands_won": 0.231,
+      "showdowns": 2385,
+      "showdowns_won": 0.361
+    },
+    "Switcher": {
+      "profit": 3834.7,
+      "luck": -5225.5,
+      "fair_bb100": 181.2,
+      "margin95": 85.0,
+      "hands_won": 0.087,
+      "showdowns": 930,
+      "showdowns_won": 0.374
+    },
+    "RLCard Rule": {
+      "profit": 21263.0,
+      "luck": 179.7,
+      "fair_bb100": 421.7,
+      "margin95": 81.0,
+      "hands_won": 0.088,
+      "showdowns": 919,
+      "showdowns_won": 0.398
+    },
+    "RLCard Random": {
+      "profit": -63082.5,
+      "luck": 2187.6,
+      "fair_bb100": -1305.4,
+      "margin95": 114.8,
+      "hands_won": 0.225,
+      "showdowns": 2532,
+      "showdowns_won": 0.311
+    }
+  },
+  "targets": {
+    "RLCard Random": {
+      "profit_from": 5788.2,
+      "fair_bb100": 95.2,
+      "margin95": 21.6,
+      "verdict": "target"
+    },
+    "CallingStation": {
+      "profit_from": 3594.6,
+      "fair_bb100": 76.2,
+      "margin95": 25.5,
+      "verdict": "target"
+    },
+    "Maniac": {
+      "profit_from": 2747.0,
+      "fair_bb100": 71.5,
+      "margin95": 23.4,
+      "verdict": "target"
+    },
+    "Switcher": {
+      "profit_from": 1371.9,
+      "fair_bb100": 15.5,
+      "margin95": 12.7,
+      "verdict": "target"
+    },
+    "RLCard Rule": {
+      "profit_from": -46.7,
+      "fair_bb100": 4.7,
+      "margin95": 9.8,
+      "verdict": "unclear"
+    },
+    "EquityBot": {
+      "profit_from": 111.7,
+      "fair_bb100": 2.1,
+      "margin95": 5.5,
+      "verdict": "unclear"
+    },
+    "RuleBot": {
+      "profit_from": 300.9,
+      "fair_bb100": 1.4,
+      "margin95": 5.8,
+      "verdict": "unclear"
+    },
+    "Dissector": {
+      "profit_from": -140.1,
+      "fair_bb100": 0.8,
+      "margin95": 7.8,
+      "verdict": "unclear"
+    },
+    "BalancedBot": {
+      "profit_from": -392.9,
+      "fair_bb100": -2.7,
+      "margin95": 7.8,
+      "verdict": "unclear"
+    }
+  },
+  "by_session": {
+    "50": {
+      "hands": 1000,
+      "bb100": 302.1,
+      "margin95": 139.7
+    },
+    "51": {
+      "hands": 1000,
+      "bb100": 204.6,
+      "margin95": 134.9
+    },
+    "52": {
+      "hands": 1000,
+      "bb100": 308.0,
+      "margin95": 144.1
+    },
+    "53": {
+      "hands": 1000,
+      "bb100": 193.6,
+      "margin95": 128.2
+    },
+    "54": {
+      "hands": 1000,
+      "bb100": 315.5,
+      "margin95": 147.6
+    }
+  },
+  "by_position": {
+    "UTG": {
+      "hands": 500,
+      "bb100": 238.6,
+      "margin95": 206.1
+    },
+    "UTG+1": {
+      "hands": 500,
+      "bb100": 383.1,
+      "margin95": 197.7
+    },
+    "UTG+2": {
+      "hands": 500,
+      "bb100": 238.5,
+      "margin95": 177.7
+    },
+    "UTG+3": {
+      "hands": 500,
+      "bb100": 439.8,
+      "margin95": 235.4
+    },
+    "UTG+4": {
+      "hands": 500,
+      "bb100": 164.4,
+      "margin95": 179.7
+    },
+    "UTG+5": {
+      "hands": 500,
+      "bb100": 296.7,
+      "margin95": 186.4
+    },
+    "big blind": {
+      "hands": 500,
+      "bb100": 64.1,
+      "margin95": 189.2
+    },
+    "button": {
+      "hands": 500,
+      "bb100": 179.2,
+      "margin95": 161.6
+    },
+    "cutoff": {
+      "hands": 500,
+      "bb100": 343.1,
+      "margin95": 203.8
+    },
+    "small blind": {
+      "hands": 500,
+      "bb100": 300.2,
+      "margin95": 217.8
+    }
+  },
+  "by_ending": {
+    "everyone else folded": {
+      "hands": 52,
+      "bb100": 1480.8,
+      "margin95": 479.6,
+      "total_bb": 770.0
+    },
+    "folded": {
+      "hands": 4590,
+      "bb100": -84.8,
+      "margin95": 10.2,
+      "total_bb": -3890.4
+    },
+    "showdown": {
+      "hands": 358,
+      "bb100": 4569.6,
+      "margin95": 718.0,
+      "total_bb": 16455.0
+    }
+  },
+  "expected_vs_fair": {
+    "0 preflop call": {
+      "count": 487,
+      "expected": 13.56,
+      "fair": 24.55,
+      "gap": 10.99,
+      "margin95": 5.34
+    },
+    "0 preflop check": {
+      "count": 23,
+      "expected": 0.67,
+      "fair": 3.68,
+      "gap": 3.02,
+      "margin95": 6.39
+    },
+    "0 preflop fold": {
+      "count": 4428,
+      "expected": 0.0,
+      "fair": 0.0,
+      "gap": 0.0,
+      "margin95": 0.0
+    },
+    "0 preflop raise large": {
+      "count": 583,
+      "expected": 0.81,
+      "fair": 22.2,
+      "gap": 21.39,
+      "margin95": 4.47
+    },
+    "0 preflop raise medium": {
+      "count": 20,
+      "expected": 23.45,
+      "fair": 41.62,
+      "gap": 18.17,
+      "margin95": 41.1
+    },
+    "0 preflop raise small": {
+      "count": 37,
+      "expected": 48.03,
+      "fair": 85.86,
+      "gap": 37.83,
+      "margin95": 25.61
+    },
+    "1 flop bet large": {
+      "count": 7,
+      "expected": 52.99,
+      "fair": 40.45,
+      "gap": -12.53,
+      "margin95": 48.31
+    },
+    "1 flop bet medium": {
+      "count": 9,
+      "expected": 30.3,
+      "fair": 27.42,
+      "gap": -2.88,
+      "margin95": 22.43
+    },
+    "1 flop bet overbet": {
+      "count": 36,
+      "expected": 26.67,
+      "fair": 67.23,
+      "gap": 40.56,
+      "margin95": 20.94
+    },
+    "1 flop bet small": {
+      "count": 34,
+      "expected": 22.63,
+      "fair": 37.45,
+      "gap": 14.81,
+      "margin95": 17.64
+    },
+    "1 flop call": {
+      "count": 46,
+      "expected": 36.71,
+      "fair": 30.0,
+      "gap": -6.71,
+      "margin95": 19.77
+    },
+    "1 flop check": {
+      "count": 85,
+      "expected": 3.42,
+      "fair": 2.97,
+      "gap": -0.45,
+      "margin95": 7.64
+    },
+    "1 flop fold": {
+      "count": 113,
+      "expected": 0.0,
+      "fair": 0.0,
+      "gap": 0.0,
+      "margin95": 0.0
+    },
+    "1 flop raise large": {
+      "count": 11,
+      "expected": 47.19,
+      "fair": 56.45,
+      "gap": 9.26,
+      "margin95": 25.59
+    },
+    "1 flop raise medium": {
+      "count": 11,
+      "expected": 69.84,
+      "fair": 79.74,
+      "gap": 9.9,
+      "margin95": 25.31
+    },
+    "1 flop raise overbet": {
+      "count": 13,
+      "expected": 50.6,
+      "fair": 48.44,
+      "gap": -2.16,
+      "margin95": 44.82
+    },
+    "1 flop raise small": {
+      "count": 13,
+      "expected": 67.31,
+      "fair": 43.4,
+      "gap": -23.91,
+      "margin95": 61.71
+    },
+    "2 turn bet large": {
+      "count": 7,
+      "expected": 48.8,
+      "fair": 70.78,
+      "gap": 21.98,
+      "margin95": 26.94
+    },
+    "2 turn bet medium": {
+      "count": 5,
+      "expected": 69.4,
+      "fair": 90.1,
+      "gap": 20.7,
+      "margin95": 14.4
+    },
+    "2 turn bet overbet": {
+      "count": 15,
+      "expected": 32.12,
+      "fair": 77.28,
+      "gap": 45.16,
+      "margin95": 36.51
+    },
+    "2 turn bet small": {
+      "count": 9,
+      "expected": 33.39,
+      "fair": 40.84,
+      "gap": 7.46,
+      "margin95": 25.89
+    },
+    "2 turn call": {
+      "count": 12,
+      "expected": 57.25,
+      "fair": 59.21,
+      "gap": 1.96,
+      "margin95": 62.8
+    },
+    "2 turn check": {
+      "count": 43,
+      "expected": 6.22,
+      "fair": 0.94,
+      "gap": -5.28,
+      "margin95": 4.63
+    },
+    "2 turn fold": {
+      "count": 33,
+      "expected": 0.0,
+      "fair": 0.0,
+      "gap": 0.0,
+      "margin95": 0.0
+    },
+    "2 turn raise large": {
+      "count": 1,
+      "expected": 119.94,
+      "fair": 130.5,
+      "gap": 10.56,
+      "margin95": null
+    },
+    "2 turn raise medium": {
+      "count": 2,
+      "expected": 138.65,
+      "fair": 127.61,
+      "gap": -11.05,
+      "margin95": 138.88
+    },
+    "2 turn raise overbet": {
+      "count": 2,
+      "expected": 26.55,
+      "fair": -19.0,
+      "gap": -45.55,
+      "margin95": 166.24
+    },
+    "2 turn raise small": {
+      "count": 3,
+      "expected": 44.12,
+      "fair": 99.11,
+      "gap": 54.98,
+      "margin95": 54.09
+    },
+    "3 river bet large": {
+      "count": 2,
+      "expected": 88.74,
+      "fair": 132.35,
+      "gap": 43.61,
+      "margin95": 25.37
+    },
+    "3 river bet medium": {
+      "count": 2,
+      "expected": 5.73,
+      "fair": -5.56,
+      "gap": -11.3,
+      "margin95": 2.45
+    },
+    "3 river bet overbet": {
+      "count": 3,
+      "expected": 49.76,
+      "fair": 91.0,
+      "gap": 41.24,
+      "margin95": 93.81
+    },
+    "3 river bet small": {
+      "count": 11,
+      "expected": 38.16,
+      "fair": 35.57,
+      "gap": -2.58,
+      "margin95": 33.72
+    },
+    "3 river call": {
+      "count": 2,
+      "expected": 6.86,
+      "fair": 77.55,
+      "gap": 70.69,
+      "margin95": 116.62
+    },
+    "3 river check": {
+      "count": 27,
+      "expected": 7.26,
+      "fair": 10.5,
+      "gap": 3.24,
+      "margin95": 10.65
+    },
+    "3 river fold": {
+      "count": 16,
+      "expected": 0.0,
+      "fair": 0.0,
+      "gap": 0.0,
+      "margin95": 0.0
+    },
+    "3 river raise small": {
+      "count": 1,
+      "expected": 17.08,
+      "fair": 135.22,
+      "gap": 118.14,
+      "margin95": null
+    }
+  },
+  "reads_by_session": [
+    {
+      "EquityBot": {
+        "fold_to_bet": 0.35,
+        "bets_when_checked_to": 0.29,
+        "raises_vs_bet": 0.18,
+        "big_bet_weak": 0.19,
+        "big_bet_strong": 0.65,
+        "actions_seen": 1103,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger",
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "BalancedBot": {
+        "fold_to_bet": 0.43,
+        "bets_when_checked_to": 0.25,
+        "raises_vs_bet": 0.14,
+        "big_bet_weak": 0.1,
+        "big_bet_strong": 0.85,
+        "actions_seen": 1377,
+        "resets": 0,
+        "leaks": [
+          "passive: respect its bets",
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "CallingStation": {
+        "fold_to_bet": 0.19,
+        "bets_when_checked_to": 0.13,
+        "raises_vs_bet": 0.01,
+        "big_bet_weak": 0.06,
+        "big_bet_strong": 0.9,
+        "actions_seen": 2407,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger",
+          "passive: respect its bets",
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "Maniac": {
+        "fold_to_bet": 0.21,
+        "bets_when_checked_to": 0.47,
+        "raises_vs_bet": 0.27,
+        "big_bet_weak": 0.28,
+        "big_bet_strong": 0.4,
+        "actions_seen": 2104,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger"
+        ]
+      },
+      "Switcher": {
+        "fold_to_bet": 0.31,
+        "bets_when_checked_to": 0.37,
+        "raises_vs_bet": 0.23,
+        "big_bet_weak": 0.31,
+        "big_bet_strong": 0.5,
+        "actions_seen": 1470,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger"
+        ]
+      },
+      "RLCard Rule": {
+        "fold_to_bet": 0.38,
+        "bets_when_checked_to": 0.62,
+        "raises_vs_bet": 0.15,
+        "big_bet_weak": 0.58,
+        "big_bet_strong": 0.3,
+        "actions_seen": 1360,
+        "resets": 0,
+        "leaks": [
+          "bets too often: call down lighter",
+          "big bets are often weak: call more"
+        ]
+      },
+      "RLCard Random": {
+        "fold_to_bet": 0.35,
+        "bets_when_checked_to": 0.57,
+        "raises_vs_bet": 0.36,
+        "big_bet_weak": 0.55,
+        "big_bet_strong": 0.28,
+        "actions_seen": 1927,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger",
+          "bets too often: call down lighter",
+          "big bets are often weak: call more"
+        ]
+      },
+      "Dissector": {
+        "fold_to_bet": 0.58,
+        "bets_when_checked_to": 0.36,
+        "raises_vs_bet": 0.21,
+        "big_bet_weak": 0.12,
+        "big_bet_strong": 0.83,
+        "actions_seen": 1167,
+        "resets": 0,
+        "leaks": [
+          "over-folds: bluff more",
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "RuleBot": {
+        "fold_to_bet": 0.65,
+        "bets_when_checked_to": 0.5,
+        "raises_vs_bet": 0.13,
+        "big_bet_weak": 0.16,
+        "big_bet_strong": 0.73,
+        "actions_seen": 1164,
+        "resets": 0,
+        "leaks": [
+          "over-folds: bluff more",
+          "big bets are nearly always strong: fold more"
+        ]
+      }
+    },
+    {
+      "EquityBot": {
+        "fold_to_bet": 0.53,
+        "bets_when_checked_to": 0.24,
+        "raises_vs_bet": 0.13,
+        "big_bet_weak": 0.12,
+        "big_bet_strong": 0.75,
+        "actions_seen": 1117,
+        "resets": 0,
+        "leaks": [
+          "passive: respect its bets",
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "BalancedBot": {
+        "fold_to_bet": 0.49,
+        "bets_when_checked_to": 0.27,
+        "raises_vs_bet": 0.08,
+        "big_bet_weak": 0.11,
+        "big_bet_strong": 0.77,
+        "actions_seen": 1312,
+        "resets": 0,
+        "leaks": [
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "CallingStation": {
+        "fold_to_bet": 0.27,
+        "bets_when_checked_to": 0.15,
+        "raises_vs_bet": 0.01,
+        "big_bet_weak": 0.06,
+        "big_bet_strong": 0.9,
+        "actions_seen": 2461,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger",
+          "passive: respect its bets",
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "Maniac": {
+        "fold_to_bet": 0.25,
+        "bets_when_checked_to": 0.52,
+        "raises_vs_bet": 0.29,
+        "big_bet_weak": 0.49,
+        "big_bet_strong": 0.33,
+        "actions_seen": 2044,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger",
+          "big bets are often weak: call more"
+        ]
+      },
+      "Switcher": {
+        "fold_to_bet": 0.35,
+        "bets_when_checked_to": 0.43,
+        "raises_vs_bet": 0.15,
+        "big_bet_weak": 0.48,
+        "big_bet_strong": 0.4,
+        "actions_seen": 1446,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger",
+          "big bets are often weak: call more"
+        ]
+      },
+      "RLCard Rule": {
+        "fold_to_bet": 0.22,
+        "bets_when_checked_to": 0.76,
+        "raises_vs_bet": 0.12,
+        "big_bet_weak": 0.53,
+        "big_bet_strong": 0.4,
+        "actions_seen": 1338,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger",
+          "bets too often: call down lighter",
+          "big bets are often weak: call more"
+        ]
+      },
+      "RLCard Random": {
+        "fold_to_bet": 0.3,
+        "bets_when_checked_to": 0.57,
+        "raises_vs_bet": 0.35,
+        "big_bet_weak": 0.52,
+        "big_bet_strong": 0.27,
+        "actions_seen": 1852,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger",
+          "bets too often: call down lighter",
+          "big bets are often weak: call more"
+        ]
+      },
+      "Dissector": {
+        "fold_to_bet": 0.49,
+        "bets_when_checked_to": 0.51,
+        "raises_vs_bet": 0.23,
+        "big_bet_weak": 0.27,
+        "big_bet_strong": 0.67,
+        "actions_seen": 1162,
+        "resets": 0,
+        "leaks": [
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "RuleBot": {
+        "fold_to_bet": 0.49,
+        "bets_when_checked_to": 0.37,
+        "raises_vs_bet": 0.1,
+        "big_bet_weak": 0.21,
+        "big_bet_strong": 0.66,
+        "actions_seen": 1231,
+        "resets": 0,
+        "leaks": [
+          "big bets are nearly always strong: fold more"
+        ]
+      }
+    },
+    {
+      "EquityBot": {
+        "fold_to_bet": 0.46,
+        "bets_when_checked_to": 0.24,
+        "raises_vs_bet": 0.16,
+        "big_bet_weak": 0.19,
+        "big_bet_strong": 0.7,
+        "actions_seen": 1097,
+        "resets": 0,
+        "leaks": [
+          "passive: respect its bets",
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "BalancedBot": {
+        "fold_to_bet": 0.43,
+        "bets_when_checked_to": 0.29,
+        "raises_vs_bet": 0.04,
+        "big_bet_weak": 0.1,
+        "big_bet_strong": 0.85,
+        "actions_seen": 1383,
+        "resets": 0,
+        "leaks": [
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "CallingStation": {
+        "fold_to_bet": 0.24,
+        "bets_when_checked_to": 0.12,
+        "raises_vs_bet": 0.01,
+        "big_bet_weak": 0.06,
+        "big_bet_strong": 0.9,
+        "actions_seen": 2453,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger",
+          "passive: respect its bets",
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "Maniac": {
+        "fold_to_bet": 0.2,
+        "bets_when_checked_to": 0.51,
+        "raises_vs_bet": 0.32,
+        "big_bet_weak": 0.42,
+        "big_bet_strong": 0.41,
+        "actions_seen": 2119,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger",
+          "big bets are often weak: call more"
+        ]
+      },
+      "Switcher": {
+        "fold_to_bet": 0.38,
+        "bets_when_checked_to": 0.45,
+        "raises_vs_bet": 0.19,
+        "big_bet_weak": 0.21,
+        "big_bet_strong": 0.62,
+        "actions_seen": 1462,
+        "resets": 0,
+        "leaks": [
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "RLCard Rule": {
+        "fold_to_bet": 0.38,
+        "bets_when_checked_to": 0.61,
+        "raises_vs_bet": 0.05,
+        "big_bet_weak": 0.54,
+        "big_bet_strong": 0.22,
+        "actions_seen": 1322,
+        "resets": 0,
+        "leaks": [
+          "bets too often: call down lighter",
+          "big bets are often weak: call more"
+        ]
+      },
+      "RLCard Random": {
+        "fold_to_bet": 0.32,
+        "bets_when_checked_to": 0.61,
+        "raises_vs_bet": 0.34,
+        "big_bet_weak": 0.52,
+        "big_bet_strong": 0.27,
+        "actions_seen": 1842,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger",
+          "bets too often: call down lighter",
+          "big bets are often weak: call more"
+        ]
+      },
+      "Dissector": {
+        "fold_to_bet": 0.49,
+        "bets_when_checked_to": 0.38,
+        "raises_vs_bet": 0.15,
+        "big_bet_weak": 0.17,
+        "big_bet_strong": 0.59,
+        "actions_seen": 1191,
+        "resets": 0,
+        "leaks": [
+          "no clear leak"
+        ]
+      },
+      "RuleBot": {
+        "fold_to_bet": 0.5,
+        "bets_when_checked_to": 0.48,
+        "raises_vs_bet": 0.08,
+        "big_bet_weak": 0.12,
+        "big_bet_strong": 0.82,
+        "actions_seen": 1196,
+        "resets": 0,
+        "leaks": [
+          "big bets are nearly always strong: fold more"
+        ]
+      }
+    },
+    {
+      "EquityBot": {
+        "fold_to_bet": 0.37,
+        "bets_when_checked_to": 0.23,
+        "raises_vs_bet": 0.12,
+        "big_bet_weak": 0.26,
+        "big_bet_strong": 0.56,
+        "actions_seen": 1132,
+        "resets": 0,
+        "leaks": [
+          "passive: respect its bets"
+        ]
+      },
+      "BalancedBot": {
+        "fold_to_bet": 0.36,
+        "bets_when_checked_to": 0.28,
+        "raises_vs_bet": 0.07,
+        "big_bet_weak": 0.12,
+        "big_bet_strong": 0.82,
+        "actions_seen": 1323,
+        "resets": 0,
+        "leaks": [
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "CallingStation": {
+        "fold_to_bet": 0.26,
+        "bets_when_checked_to": 0.12,
+        "raises_vs_bet": 0.01,
+        "big_bet_weak": 0.06,
+        "big_bet_strong": 0.89,
+        "actions_seen": 2471,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger",
+          "passive: respect its bets",
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "Maniac": {
+        "fold_to_bet": 0.22,
+        "bets_when_checked_to": 0.52,
+        "raises_vs_bet": 0.31,
+        "big_bet_weak": 0.34,
+        "big_bet_strong": 0.35,
+        "actions_seen": 2051,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger"
+        ]
+      },
+      "Switcher": {
+        "fold_to_bet": 0.31,
+        "bets_when_checked_to": 0.47,
+        "raises_vs_bet": 0.19,
+        "big_bet_weak": 0.32,
+        "big_bet_strong": 0.31,
+        "actions_seen": 1481,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger"
+        ]
+      },
+      "RLCard Rule": {
+        "fold_to_bet": 0.31,
+        "bets_when_checked_to": 0.76,
+        "raises_vs_bet": 0.19,
+        "big_bet_weak": 0.45,
+        "big_bet_strong": 0.36,
+        "actions_seen": 1345,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger",
+          "bets too often: call down lighter",
+          "big bets are often weak: call more"
+        ]
+      },
+      "RLCard Random": {
+        "fold_to_bet": 0.33,
+        "bets_when_checked_to": 0.57,
+        "raises_vs_bet": 0.39,
+        "big_bet_weak": 0.5,
+        "big_bet_strong": 0.33,
+        "actions_seen": 1888,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger",
+          "bets too often: call down lighter",
+          "big bets are often weak: call more"
+        ]
+      },
+      "Dissector": {
+        "fold_to_bet": 0.53,
+        "bets_when_checked_to": 0.41,
+        "raises_vs_bet": 0.27,
+        "big_bet_weak": 0.19,
+        "big_bet_strong": 0.61,
+        "actions_seen": 1184,
+        "resets": 0,
+        "leaks": [
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "RuleBot": {
+        "fold_to_bet": 0.51,
+        "bets_when_checked_to": 0.42,
+        "raises_vs_bet": 0.15,
+        "big_bet_weak": 0.08,
+        "big_bet_strong": 0.87,
+        "actions_seen": 1189,
+        "resets": 0,
+        "leaks": [
+          "big bets are nearly always strong: fold more"
+        ]
+      }
+    },
+    {
+      "EquityBot": {
+        "fold_to_bet": 0.46,
+        "bets_when_checked_to": 0.28,
+        "raises_vs_bet": 0.2,
+        "big_bet_weak": 0.11,
+        "big_bet_strong": 0.77,
+        "actions_seen": 1111,
+        "resets": 0,
+        "leaks": [
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "BalancedBot": {
+        "fold_to_bet": 0.43,
+        "bets_when_checked_to": 0.27,
+        "raises_vs_bet": 0.09,
+        "big_bet_weak": 0.14,
+        "big_bet_strong": 0.78,
+        "actions_seen": 1325,
+        "resets": 0,
+        "leaks": [
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "CallingStation": {
+        "fold_to_bet": 0.27,
+        "bets_when_checked_to": 0.13,
+        "raises_vs_bet": 0.01,
+        "big_bet_weak": 0.05,
+        "big_bet_strong": 0.91,
+        "actions_seen": 2574,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger",
+          "passive: respect its bets",
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "Maniac": {
+        "fold_to_bet": 0.25,
+        "bets_when_checked_to": 0.41,
+        "raises_vs_bet": 0.28,
+        "big_bet_weak": 0.44,
+        "big_bet_strong": 0.44,
+        "actions_seen": 2177,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger",
+          "big bets are often weak: call more"
+        ]
+      },
+      "Switcher": {
+        "fold_to_bet": 0.32,
+        "bets_when_checked_to": 0.53,
+        "raises_vs_bet": 0.22,
+        "big_bet_weak": 0.37,
+        "big_bet_strong": 0.46,
+        "actions_seen": 1500,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger"
+        ]
+      },
+      "RLCard Rule": {
+        "fold_to_bet": 0.35,
+        "bets_when_checked_to": 0.63,
+        "raises_vs_bet": 0.14,
+        "big_bet_weak": 0.61,
+        "big_bet_strong": 0.2,
+        "actions_seen": 1333,
+        "resets": 0,
+        "leaks": [
+          "calls too much: stop bluffing, value bet bigger",
+          "bets too often: call down lighter",
+          "big bets are often weak: call more"
+        ]
+      },
+      "RLCard Random": {
+        "fold_to_bet": 0.37,
+        "bets_when_checked_to": 0.55,
+        "raises_vs_bet": 0.37,
+        "big_bet_weak": 0.41,
+        "big_bet_strong": 0.34,
+        "actions_seen": 1936,
+        "resets": 0,
+        "leaks": [
+          "bets too often: call down lighter",
+          "big bets are often weak: call more"
+        ]
+      },
+      "Dissector": {
+        "fold_to_bet": 0.67,
+        "bets_when_checked_to": 0.3,
+        "raises_vs_bet": 0.2,
+        "big_bet_weak": 0.1,
+        "big_bet_strong": 0.66,
+        "actions_seen": 1147,
+        "resets": 0,
+        "leaks": [
+          "over-folds: bluff more",
+          "big bets are nearly always strong: fold more"
+        ]
+      },
+      "RuleBot": {
+        "fold_to_bet": 0.52,
+        "bets_when_checked_to": 0.37,
+        "raises_vs_bet": 0.07,
+        "big_bet_weak": 0.09,
+        "big_bet_strong": 0.8,
+        "actions_seen": 1216,
+        "resets": 0,
+        "leaks": [
+          "big bets are nearly always strong: fold more"
+        ]
+      }
+    }
+  ]
+}
