@@ -1,14 +1,13 @@
-"""What Dissector believes about one opponent, learned from their actions and shown cards."""
+"""What the bot believes about one opponent, learned from their actions and shown cards."""
 
 from __future__ import annotations
 
 from collections import defaultdict
 
-from poker_bot.core.cards import STRENGTH_BINS, strength_bin
-from poker_bot.core.game_view import size_bucket
+from matthews_poker_bot.cards import STRENGTH_BINS, strength_bins
+from matthews_poker_bot.situation import size_bucket
 
-# Starting guesses, used until there is enough evidence.
-FOLD_PRIOR = (0.35, 0.45, 0.52, 0.60)  # how often they fold to a small ... overbet
+# Starting guess, used until there is enough evidence.
 HANDS_PRIOR = {  # how strong their hand is when they do this, from the weakest tenth to the best
     "raise": (0.05, 0.05, 0.05, 0.05, 0.06, 0.07, 0.10, 0.14, 0.19, 0.24),
     "call": (0.02, 0.04, 0.06, 0.07, 0.11, 0.13, 0.16, 0.16, 0.14, 0.11),
@@ -25,13 +24,12 @@ KEEP_AFTER_DRIFT = 0.15
 class OpponentModel:
     """Counts what one opponent does. Old evidence fades a little with every new action."""
 
-    def __init__(self, decay=0.997, fold_prior=FOLD_PRIOR):
+    def __init__(self, decay, fold_prior):
         self.decay, self.fold_prior = decay, fold_prior
         self.folds = defaultdict(lambda: [0.0, 0.0])  # [folds, chances]
         self.raises = defaultdict(lambda: [0.0, 0.0])  # [raises, chances]
         self.hands = defaultdict(lambda: [0.0] * STRENGTH_BINS)  # hands shown, by strength
         self.recent = []  # recent surprises: (actual - expected, variance)
-        self.resets, self.seen = 0, 0
 
     # ------------------------------------------------------------ learning
     def _count(self, cell, happened):
@@ -40,7 +38,6 @@ class OpponentModel:
 
     def observe(self, action):
         """Learn from something they did."""
-        self.seen += 1
         postflop, raised = action.street > 0, action.kind == "raise"
         self._count(self.raises[postflop, action.facing], raised)
         if not postflop:
@@ -74,14 +71,14 @@ class OpponentModel:
             for table in (self.folds, self.raises, self.hands):
                 for cell in table.values():
                     cell[:] = [x * KEEP_AFTER_DRIFT for x in cell]
-            self.recent, self.resets = [], self.resets + 1
+            self.recent = []
 
     def reveal(self, actions, hole):
         """Learn what they held each time they acted, once their cards are shown."""
         for action in actions:
             if action.kind == "fold":
                 continue
-            strength = strength_bin(hole, action.board)
+            strength = strength_bins(action.board)[hole]
             key = (action.street > 0, action.kind, size_bucket(action.size) >= LARGE)
             for k in (key, key[:2]):
                 cell = self.hands[k]
@@ -145,36 +142,3 @@ class OpponentModel:
                 (shown[i] + share[i] * weight) / (total + weight) for i in range(STRENGTH_BINS)
             ]
         return [x * STRENGTH_BINS for x in share]
-
-    # ------------------------------------------------------------ explaining
-    def report(self):
-        """A readable summary of how they play after the flop."""
-        folded, chances = self.folds[(True,)]
-        folds = (folded + 4.5) / (chances + 10)
-        bets, raises = self.raise_rate(True, False), self.raise_rate(True, True)
-        big_bets = self.hand_likelihood(True, "raise", True)
-        weak = sum(big_bets[:6]) / STRENGTH_BINS
-        strong = sum(big_bets[8:]) / STRENGTH_BINS
-
-        leaks = [
-            advice
-            for found, advice in (
-                (folds > 0.55, "over-folds: bluff more"),
-                (folds < 0.35, "calls too much: stop bluffing, value bet bigger"),
-                (bets > 0.55, "bets too often: call down lighter"),
-                (bets < 0.25, "passive: respect its bets"),
-                (strong > 0.6, "big bets are nearly always strong: fold more"),
-                (weak > 0.4, "big bets are often weak: call more"),
-            )
-            if found
-        ]
-        return dict(
-            fold_to_bet=round(folds, 2),
-            bets_when_checked_to=round(bets, 2),
-            raises_vs_bet=round(raises, 2),
-            big_bet_weak=round(weak, 2),
-            big_bet_strong=round(strong, 2),
-            actions_seen=self.seen,
-            resets=self.resets,
-            leaks=leaks or ["no clear leak"],
-        )

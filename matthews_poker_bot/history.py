@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from poker_bot.core.game_view import BOARD_CARDS, STREETS, Action, phase
+from matthews_poker_bot.situation import BOARD_CARDS, STREETS, Action, phase
 
 STREET_NUMBERS = {name: number for number, name in enumerate(STREETS)}
 PLAYER_MOVES = ("fold", "check", "call", "raise", "bet")

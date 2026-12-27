@@ -3,5 +3,5 @@ __pycache__/
 .venv/
 venv/
 
-# Your own hand history
+# Your own hand history from the old Advisor
 saved/advisor_hands.jsonl

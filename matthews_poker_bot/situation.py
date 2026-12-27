@@ -1,4 +1,4 @@
-"""What a player can see: the actions so far, and the situation when it is their turn."""
+"""What the bot can see: the actions so far, and the situation when it is its turn."""
 
 from __future__ import annotations
 
@@ -17,27 +17,26 @@ class Action:
     board: tuple
     facing: bool  # was there a bet to call?
     invested: bool  # had they already bet or raised this street?
-    phase: str = ""  # see phase()
+    phase: str  # see phase()
 
 
 @dataclass
 class View:
-    """Everything a bot knows when it has to act. All amounts are in chips."""
+    """Everything the bot knows when it has to act. All amounts are in chips."""
 
-    me: str
     hole: tuple
     board: tuple
     street: int
-    pot: int  # everything in the middle, including current bets
+    pot: int  # everything in the middle that we can win, including current bets
     to_call: int  # already capped by our stack
     my_bet: int  # our chips in front of us this street
     stack: int  # chips behind
     min_raise: int | None  # smallest legal "raise to", None if raising is not allowed
     max_raise: int | None
     bb: int
-    live: list  # opponents still in: (name, bet this street, stack, has acted)
+    live: list  # opponents still in: (name, bet this street, stack)
     history: list  # Actions this hand
-    players: int = 4  # how many were dealt in
+    players: int  # how many were dealt in
 
 
 def phase(street, chips, bb, players):
